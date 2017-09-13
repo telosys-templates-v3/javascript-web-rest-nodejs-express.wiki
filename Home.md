@@ -41,7 +41,7 @@ By default the server is listening on port 3000
 
 The API 'root URI' the one you have defined in the 'variables' ( e.g. `/api/v1` )
 
-You can test it with an URL like `http://localhost:3000/api/v1/car` for a `car` entity.
+You can test the backend with an URL like `http://localhost:3000/api/v1/car` for a `car` entity.
 
 ## List of the dependencies installed with `npm install`
 
