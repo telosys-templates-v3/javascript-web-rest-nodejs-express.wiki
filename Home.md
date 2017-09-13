@@ -13,7 +13,7 @@
 
 ### 2. Generate your code with the current bundle
 
-* Define the variable `REST_API_ROOT` ( for example `REST_API_ROOT=/api/v1` )
+* Define the variable `REST_API_ROOT` in `telosys-tools.cfg` ( for example `REST_API_ROOT=/api/v1` )
 
 * Download the bundle containing the templates
 
