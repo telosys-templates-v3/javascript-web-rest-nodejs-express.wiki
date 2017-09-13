@@ -1,4 +1,4 @@
-# Node.JS server wiki
+# Telosys bundle for REST API backend based on NodeJS 
 
 ## Requirements
 
