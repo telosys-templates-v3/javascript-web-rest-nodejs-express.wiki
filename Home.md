@@ -51,6 +51,12 @@ The API 'root URI' the one you have defined in the 'variables' ( e.g. `/api/v1` 
 
 You can test the backend with an URL like `http://localhost:3000/api/v1/car` for a `car` entity.
 
+### 5. Test the generated application 
+
+The simplest way to test the generated back-end is to use PostMan
+
+The PostMan test scripts can be also be generated with Telosys ( see the **web-rest-postman** bundle )
+
 ## List of the dependencies installed with `npm install`
 
 - [Body-parser](https://www.npmjs.com/package/body-parser), a Node.js body parsing middleware.
