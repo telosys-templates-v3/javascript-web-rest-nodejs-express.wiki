@@ -3,8 +3,12 @@
 ## Requirements
 
 - **[NodeJS]** (https://nodejs.org/en/) engine ver 6.11 to run the application 
+
+  You can check it with **`node -v`**
+
 - **NPM** (node package manager) to install the dependencies (see the full list below at "Dependencies").
 
+  You can check it with **`npm -v`**
 
 
 ## Getting started
